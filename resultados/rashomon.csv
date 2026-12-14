@@ -1,0 +1,18 @@
+,lineal (R2=0.361),bosque (R2=0.348),boosting (R2=0.355)
+educ_jefe,0.076,0.038,0.055
+hacinamiento,0.01,0.037,0.029
+prop_perceptores,0.015,0.013,0.023
+pared_ladrillo,0.011,0.01,0.008
+tam_hogar,0.012,0.007,0.012
+internet,0.011,0.002,0.006
+electricidad,-0.0,0.001,0.0
+lengua_nativa,-0.0,0.001,0.001
+piso_tierra,0.006,0.001,0.007
+cocina_lena,0.007,0.001,0.004
+agua_red,0.003,0.0,0.006
+rural,0.004,0.0,0.003
+perceptores,0.001,-0.0,0.001
+ruido,0.0,-0.001,0.006
+sexo_jefe,0.003,-0.002,-0.001
+desague_red,-0.002,-0.003,-0.004
+edad_jefe,0.0,-0.004,-0.003

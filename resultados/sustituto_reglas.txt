@@ -1,0 +1,24 @@
+Fidelidad (R2 sustituto vs bosque, prueba): 0.815
+
+|--- educ_jefe <= 6.50
+|   |--- pared_ladrillo <= 0.50
+|   |   |--- prop_perceptores <= 0.65
+|   |   |   |--- value: [5.78]
+|   |   |--- prop_perceptores >  0.65
+|   |   |   |--- value: [6.00]
+|   |--- pared_ladrillo >  0.50
+|   |   |--- hacinamiento <= 1.10
+|   |   |   |--- value: [6.41]
+|   |   |--- hacinamiento >  1.10
+|   |   |   |--- value: [6.03]
+|--- educ_jefe >  6.50
+|   |--- hacinamiento <= 0.61
+|   |   |--- pared_ladrillo <= 0.50
+|   |   |   |--- value: [6.80]
+|   |   |--- pared_ladrillo >  0.50
+|   |   |   |--- value: [7.35]
+|   |--- hacinamiento >  0.61
+|   |   |--- hacinamiento <= 1.12
+|   |   |   |--- value: [6.66]
+|   |   |--- hacinamiento >  1.12
+|   |   |   |--- value: [6.18]

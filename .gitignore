@@ -1,0 +1,19 @@
+﻿# Entornos y cache de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Datos crudos de ENAHO: se descargan del INEI (ver README)
+data/raw/*
+!data/raw/LEEME.md
+*.zip
+*.sav
+*.dta
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/
+.positron/

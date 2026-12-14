@@ -1,0 +1,5 @@
+modulo,archivo,filas,columnas,filas_puno,col_texto,col_enteras,col_decimales,pct_celdas_perdidas,mb
+34 Sumaria,Sumaria-2024.csv,33691,163,1123,0,57,106,0.0,23.6
+01 Vivienda y hogar,Enaho01-2024-100.csv,44731,338,1883,303,31,4,0.0,36.6
+02 Miembros del hogar,Enaho01-2024-200.csv,117721,40,3396,25,14,1,0.0,16.0
+03 Educación,Enaho01A-2024-300.csv,106619,495,3161,472,21,2,0.0,113.2

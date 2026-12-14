@@ -1,0 +1,5 @@
+modelo,r2_prueba,rmse_prueba,r2_cv5
+lineal,0.361,0.516,0.363
+arbol,0.29,0.544,0.254
+bosque,0.348,0.521,0.35
+boosting,0.355,0.518,0.327

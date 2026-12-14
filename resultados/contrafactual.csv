@@ -1,0 +1,7 @@
+cambio,pred_log,gasto_pc_soles,alcanza_mediana
+educ_jefe -> 6 (secundaria completa),5.572,263.006,False
+educ_jefe -> 8 (superior no univ. completa),5.848,346.484,False
+hacinamiento -> 1 (una persona por habitación),5.769,320.095,False
+pared_ladrillo -> 1,5.77,320.477,False
+un perceptor más,5.523,250.368,False
+educ 8 + hacinamiento 1,6.138,462.903,True

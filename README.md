@@ -44,6 +44,7 @@ src/03_importancia.py           importancia por permutación frente a impureza (
 src/04_rashomon_sustituto.py    efecto Rashomon y árbol sustituto global
 src/05_efectos.py               PDP, ICE y ALE
 src/06_shap.py                  SHAP global y de hogares concretos
+src/07_interacciones_contrafactual.py  lectura lineal, estadístico H, dependencia SHAP y contrafactual
 figs/                           figuras
 resultados/                     tablas
 ```
@@ -65,6 +66,7 @@ python src/03_importancia.py
 python src/04_rashomon_sustituto.py
 python src/05_efectos.py
 python src/06_shap.py
+python src/07_interacciones_contrafactual.py
 ```
 
 ## Resultados principales
@@ -83,6 +85,10 @@ python src/06_shap.py
 - **PDP:** pasar de secundaria completa (6) a superior no universitaria completa (8) sube el gasto predicho de S/ 445 a S/ 652 al mes. El hacinamiento reduce el gasto hasta unas 1,5 personas por habitación y luego se estabiliza.
 - **ALE frente a PDP:** `tam_hogar` está correlacionado con `perceptores` (r = 0,69) y con `hacinamiento` (r = 0,55). Su efecto con ALE (rango 0,25) es mayor que con PDP (0,19).
 - **SHAP:** el valor base es 6,130 (S/ 459 al mes) y la suma de las contribuciones coincide con la predicción. En el hogar de mayor gasto pesan la educación (+0,45), el bajo hacinamiento (+0,41) y las paredes de ladrillo (+0,27).
+
+- **Lectura lineal engañosa:** el modelo lineal da a `educ_jefe` un coeficiente pequeño (0,077 por nivel) y pone primero a `prop_perceptores` e `internet`, aunque educación es la variable más importante por permutación.
+- **Interacciones (H de Friedman):** la más fuerte es educación × hacinamiento (H = 0,36), seguida de hacinamiento × paredes de ladrillo (0,29).
+- **Contrafactual:** el hogar de menor gasto predicho (S/ 239) no llega a la mediana de Puno (S/ 452) con un solo cambio; sí llega (S/ 463) si el jefe tuviera superior no universitaria completa y hubiera una persona por habitación.
 
 ## Limitaciones
 

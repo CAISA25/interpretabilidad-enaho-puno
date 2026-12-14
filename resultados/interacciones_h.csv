@@ -1,0 +1,11 @@
+par,H
+educ_jefe x hacinamiento,0.355
+hacinamiento x pared_ladrillo,0.293
+prop_perceptores x rural,0.147
+hacinamiento x prop_perceptores,0.107
+educ_jefe x prop_perceptores,0.078
+prop_perceptores x pared_ladrillo,0.06
+educ_jefe x rural,0.045
+hacinamiento x rural,0.031
+pared_ladrillo x rural,0.03
+educ_jefe x pared_ladrillo,0.017

@@ -1,0 +1,3 @@
+hogar,prediccion_log,tam_hogar,perceptores,prop_perceptores,rural,sexo_jefe,edad_jefe,educ_jefe,lengua_nativa,piso_tierra,pared_ladrillo,agua_red,desague_red,electricidad,cocina_lena,internet,hacinamiento,ruido
+bajo,5.475921422807536,-0.0965,-0.0153,-0.1641,-0.0204,-0.0133,0.0567,-0.0707,-0.0029,-0.0795,-0.0824,0.0162,-0.008,-0.002,0.0156,0.0162,-0.176,-0.0273
+alto,7.533982972640759,0.0017,0.0005,0.0868,0.0524,-0.0285,0.0621,0.4503,0.0208,0.0524,0.2693,-0.0031,0.0125,0.0007,0.0093,0.0118,0.4052,0.0001
